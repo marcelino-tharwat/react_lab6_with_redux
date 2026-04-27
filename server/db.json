@@ -1,0 +1,40 @@
+{
+  "products": [
+    {
+      "name": "Laptop",
+      "price": 100,
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "Smartphone",
+      "price": 500
+    },
+    {
+      "name": "Headphones",
+      "price": 199.99,
+      "id": "3"
+    },
+    {
+      "id": "4",
+      "name": "Mouse",
+      "price": 29.99
+    },
+    {
+      "id": "5",
+      "name": "Keyboard",
+      "price": 49.99
+    },
+    {
+      "name": "USB Cable",
+      "price": 100,
+      "id": "7"
+    },
+    {
+      "name": "tv",
+      "price": 100000,
+      "id": "dQSCNNo9_a0"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
